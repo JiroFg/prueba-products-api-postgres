@@ -1,6 +1,6 @@
-# API de Productos
+# API de Productos con Postgres
 
-Este proyecto es una prueba tecnica que consiste en una API para gestionar productos, construida con Go, Graphql y Docker, siguiendo Clean Architecture, buenas practicas y los principios SOLID, la finalidad de esto es que nuestro codigo sea escalable, mantenible y testeable, dado que cuando nuestras capas estan fuertemente acopladas es dificil realizar test unitarios y realizar modificaciones, por ejemplo si quisieramos cambiar la base de datos, o quisieramos cambiar de Graphql a REST con esta estructura no tendriamos que realizar grandes modificaciones.
+Este proyecto es una prueba tecnica que consiste en una API para gestionar productos, construida con Go, Graphql, Docker y Postgres, siguiendo Clean Architecture, buenas practicas y los principios SOLID, la finalidad de esto es que nuestro codigo sea escalable, mantenible y testeable, dado que cuando nuestras capas estan fuertemente acopladas es dificil realizar test unitarios y realizar modificaciones, por ejemplo si quisieramos cambiar la base de datos, o quisieramos cambiar de Graphql a REST con esta estructura no tendriamos que realizar grandes modificaciones.
 
 Este ejemplo contiene dos elementos precargados en el repositorio de productos para pruebas
 
