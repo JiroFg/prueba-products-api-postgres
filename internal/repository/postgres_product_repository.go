@@ -3,6 +3,7 @@ package repository
 import (
 	"context"
 	"sync"
+	"time"
 
 	"github.com/JiroFg/prueba-products-api/internal/domain/entities"
 	"github.com/jackc/pgx/v5"
@@ -29,16 +30,18 @@ func (r *PostgresProductRepository) GetProducts(ctx context.Context) ([]*entitie
 
 	for rows.Next() {
 		product := &entities.Product{}
+		var createdAt time.Time
 		err := rows.Scan(
 			&product.ID,
 			&product.Name,
 			&product.Price,
 			&product.Stock,
-			&product.CreatedAt,
+			&createdAt,
 		)
 		if err != nil {
 			return nil, err
 		}
+		product.CreatedAt = createdAt.Format("2006-01-02 15:04:05")
 		products = append(products, product)
 	}
 	if err := rows.Err(); err != nil {
